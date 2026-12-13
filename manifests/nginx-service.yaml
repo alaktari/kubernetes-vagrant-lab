@@ -1,0 +1,20 @@
+
+apiVersion: v1
+kind: Service
+metadata:
+  name: nginx-service
+spec:
+  selector:
+    app: nginx
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 80
+  type: ClusterIP
+
+# - kind: Service         |  create a Service.
+# - name: nginx-service   |  give it that name.
+# - selector              |  find Pods with app: nginx.
+# - port: 80              |  the port clients use to reach the Service.
+# - targetPort: 80        |  the port on the Nginx Pods.
+# - type: ClusterIP       |  make the Service reachable inside the Kubernetes cluster.

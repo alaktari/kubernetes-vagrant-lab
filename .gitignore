@@ -1,0 +1,11 @@
+# Vagrant local machine data
+.vagrant/
+
+# Generated Kubernetes join command and credentials
+.generated/
+
+# Log files
+*.log
+
+# Operating system files
+.DS_Store
